@@ -8,7 +8,7 @@ export const membershipHero = {
   supporting:
     "Skip repeating the full quote form every time. Members get a direct line, remembered preferences, and priority staging when you need to move.",
   image: media.sprinterInterior,
-  imageAlt: "Guests in the Executive Sprinter cabin with ambient LED lighting",
+  imageAlt: "Executive Sprinter cabin with quilted leather captain chairs and starlight ceiling",
   cta: { label: "Apply for membership", href: "#apply" },
 };
 

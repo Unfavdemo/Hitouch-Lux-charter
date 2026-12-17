@@ -17,7 +17,7 @@ export const featuredSprinter = {
   blurb:
     "When the occasion calls for a private lounge in motion—game days, wine country, executive travel—we stage this cabin: partition-ready, Wi‑Fi enabled, and set to your preferences before the door opens. Assignment is by itinerary, not by client pick-list.",
   image: media.sprinterInterior,
-  alt: "Executive Sprinter cabin with leather captain chairs and ambient LEDs",
+  alt: "Executive Sprinter cabin with quilted leather captain chairs and starlight ceiling",
 };
 
 export const experienceCategories = [
